@@ -1,5 +1,8 @@
 # EML Go Engineering Roadmap: Remaining Work & Recommendations
 
+This project is released under the [Unlicense](https://unlicense.org).
+
+
 An evidence-based engineering roadmap for `emlgo` tracking the remaining open items.
 Completed improvements (IMP-02 through IMP-19, and the `amd64` portions of IMP-01 and
 IMP-20) have been verified, merged, and archived in Git history and release notes.
